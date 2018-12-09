@@ -23,9 +23,12 @@ y = START_NODE[1]
 cost = 1
 
 fig, ax = plt.subplots()
+print(fig.dpi)
+fig.set_size_inches(19.2, 9.43, True)
+print(fig.dpi)
 ax.imshow(IMAGE)
-kwargs = {"width" : 0.1,
-          "head_width" : 0.5,
+kwargs = {"width" : 0.01,
+          "head_width" : 0.4,
           "length_includes_head" : True}
 value = 1000*np.ones((M, N))
 change = True

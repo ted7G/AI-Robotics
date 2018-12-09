@@ -219,6 +219,6 @@ def init():
         ax.plot(lm[0], lm[1], 'g*')
     return lines, particle_dots, sense_lines,
 
-anim = animation.FuncAnimation(fig, animate, 200, interval=50, init_func=init)
+anim = animation.FuncAnimation(fig, animate, 200, interval=1, init_func=init)
 plt.show()
 #anim.save("car.gif", writer="imagemagick")
